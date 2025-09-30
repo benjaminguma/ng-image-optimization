@@ -10,6 +10,8 @@ import { LocalAndRemoteImageComponent } from './local-and-remote-image/local-and
 <local-use/>
 
 <remote-image-use/>
+
+<local-and-remote-image/>
 `,
   providers: []
 })
