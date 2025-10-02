@@ -7,6 +7,14 @@ import { NgOptimizedImage } from '@angular/common';
   template: `
   <h3>Local image</h3>
 
+        <img
+        width="800"
+        height="600"
+        [ngSrc]="localImages[3]"
+        placeholder="data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAABwBQCdASoeABYAPn04lEeko6IhN/qoAJAPiWUAtOmMvNuEG3k3qonsrAxlVBwKRSuctL6AAP5RW9WtEC0SDum4fF68ZQfeqBp3ieyso2Hc2ynsYXNcHAVa/DMTVvEUDdP0bRJtvmL3wvsyJ806MJRwREZAAVSaRrRK08CE6p8y76jW+EO/e7rKmFK5yUhVi3z7XYbOSbwkJ+X7ferG15xGCnyYvNIHoozVzX9IOCk0RxXcw5ZqEee3QgU+m05NtntkAAAA"
+      />
+
+
  <div
   style="
     width: 300px;
@@ -26,6 +34,8 @@ import { NgOptimizedImage } from '@angular/common';
   <H1>Hello</H1>
   <p>testing Backgrounds</p>
 </div> 
+
+
   @for (img of   localImages; track $index) {
     <div style="padding-top: 200px">
       <img

@@ -7,8 +7,8 @@ import { LocalAndRemoteImageComponent } from './local-and-remote-image/local-and
   selector: 'app-root',
   imports: [LocalImageComponent, RemoteImageComponent, LocalAndRemoteImageComponent],
   template: `
-<local-use/>
-<!-- <remote-image-use/> -->
+<!-- <local-use/> -->
+<remote-image-use/>
 <!-- <local-and-remote-image/> -->
 `,
   providers: []
