@@ -6,6 +6,26 @@ import { NgOptimizedImage } from '@angular/common';
   imports: [NgOptimizedImage],
   template: `
   <h3>Local image</h3>
+
+ <div
+  style="
+    width: 300px;
+    height: 700px;
+    overflow: hidden;
+    position: relative;
+    margin-inline: auto;
+    margin-top:700px;
+    padding:30px;
+  "
+>
+  <img
+    fill
+    [ngSrc]="localImages[3]"
+    style="object-fit: cover; z-index: -1"
+  />
+  <H1>Hello</H1>
+  <p>testing Backgrounds</p>
+</div> 
   @for (img of   localImages; track $index) {
     <div style="padding-top: 200px">
       <img
