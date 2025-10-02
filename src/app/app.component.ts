@@ -8,11 +8,11 @@ import { LocalAndRemoteImageComponent } from './local-and-remote-image/local-and
   imports: [LocalImageComponent, RemoteImageComponent, LocalAndRemoteImageComponent],
   template: `
 <local-use/>
-
-<remote-image-use/>
+<!-- <remote-image-use/> -->
+<!-- <local-and-remote-image/> -->
 `,
   providers: []
 })
 export class AppComponent {
-  images = ["2.webp", "3.webp", "4.jpg", "5.jpg", "6.jpg", "7.jpg", "8.jpg", "9.jpg"]
+
 }
