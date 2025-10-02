@@ -22,6 +22,8 @@ import { Component } from '@angular/core';
       height="590"
       [ngSrc]="img"
       placeholder
+      [placeholderConfig]="{blur:false}"
+      [priority]="$index ===0"
     />
   </div>
 }
