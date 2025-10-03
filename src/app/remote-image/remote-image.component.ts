@@ -24,6 +24,7 @@ import { Component } from '@angular/core';
       placeholder
       [placeholderConfig]="{blur:false}"
       [priority]="$index ===0"
+      ngSrcset="200w, 700w, 900w"
     />
   </div>
 }
