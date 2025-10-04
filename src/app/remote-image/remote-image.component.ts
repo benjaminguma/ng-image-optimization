@@ -10,6 +10,7 @@ import { Component } from '@angular/core';
     provide: IMAGE_CONFIG,
     useValue: {
       placeholderResolution: 40,
+      breakpoints: [500, 600, 1000]
     }
   },
   ],
@@ -24,7 +25,7 @@ import { Component } from '@angular/core';
       placeholder
       [placeholderConfig]="{blur:false}"
       [priority]="$index ===0"
-      ngSrcset="200w, 700w, 900w"
+      sizes="(max-width: 30em) 100vw"
     />
   </div>
 }
