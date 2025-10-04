@@ -8,8 +8,8 @@ import { LocalAndRemoteImageComponent } from './local-and-remote-image/local-and
   imports: [LocalImageComponent, RemoteImageComponent, LocalAndRemoteImageComponent],
   template: `
 <!-- <local-use/> -->
-<remote-image-use/>
-<!-- <local-and-remote-image/> -->
+<!-- <remote-image-use/> -->
+<local-and-remote-image/>
 `,
   providers: []
 })
